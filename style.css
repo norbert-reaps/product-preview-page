@@ -42,12 +42,12 @@ img {
 
 span {
     color: grey;
-    font-family: 'Fraunces', serif;
 }
 
 #price {
     color: hsl(158, 41%, 36%);
     font-size: 35px;
+    font-family: 'Fraunces', serif;
     font-weight: 700;
 }
 
