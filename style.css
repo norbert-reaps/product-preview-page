@@ -62,6 +62,9 @@ button {
 }
 
 @media (max-width: 600px) {
+    body {
+      height: 98vh;
+    }
     #container {
         width: 95vw;
         flex-wrap: wrap;
