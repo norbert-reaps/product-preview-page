@@ -77,6 +77,7 @@ button {
     #info {
         width: 100%;
         padding: 20px;
+        padding-top: 10px;
     }
     #image {
         width: 100%;
